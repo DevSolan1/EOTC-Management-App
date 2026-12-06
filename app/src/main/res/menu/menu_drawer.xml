@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_dashboard"
+            android:title="@string/dashboard" />
+        <item
+            android:id="@+id/nav_structure"
+            android:title="@string/church_structure" />
+        <item
+            android:id="@+id/nav_members"
+            android:title="@string/members" />
+        <item
+            android:id="@+id/nav_announcements"
+            android:title="@string/announcements" />
+        <item
+            android:id="@+id/nav_events"
+            android:title="@string/events" />
+        <item
+            android:id="@+id/nav_attendance"
+            android:title="@string/attendance" />
+        <item
+            android:id="@+id/nav_transfers"
+            android:title="@string/transfers" />
+        <item
+            android:id="@+id/nav_accounts"
+            android:title="@string/accounts" />
+        <item
+            android:id="@+id/nav_reports"
+            android:title="@string/reports" />
+    </group>
+    <item
+        android:id="@+id/nav_logout"
+        android:title="@string/logout" />
+</menu>

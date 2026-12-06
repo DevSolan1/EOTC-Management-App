@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="eotc_green">#0B6B3A</color>
+    <color name="eotc_green_dark">#084D2A</color>
+    <color name="eotc_green_soft">#E7F4EC</color>
+    <color name="eotc_gold">#C9A227</color>
+    <color name="eotc_gold_soft">#F8EFCF</color>
+    <color name="eotc_red">#8B1E1E</color>
+    <color name="eotc_cream">#F4EBD8</color>
+    <color name="eotc_surface">#FFFDF8</color>
+    <color name="eotc_ink">#1C1410</color>
+    <color name="eotc_muted">#6B5E52</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Login screen premium tokens -->
+    <color name="login_primary">#075E3B</color>
+    <color name="login_primary_deep">#06452F</color>
+    <color name="login_gold">#D4AF37</color>
+    <color name="login_ivory">#F8F5EB</color>
+    <color name="login_text_primary">#173D2D</color>
+    <color name="login_text_secondary">#777777</color>
+    <color name="login_input_border">#D8DED9</color>
+    <color name="login_error">#C0392B</color>
+    <color name="login_divider">#EDE8D8</color>
+</resources>

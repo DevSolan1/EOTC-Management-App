@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Base.Theme.ChurchManagementApp" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/eotc_green</item>
+        <item name="colorPrimaryDark">@color/eotc_green_dark</item>
+        <item name="colorSecondary">@color/eotc_gold</item>
+        <item name="android:statusBarColor">@color/eotc_green_dark</item>
+        <item name="android:navigationBarColor">@color/eotc_cream</item>
+        <item name="android:windowBackground">@color/eotc_cream</item>
+        <item name="colorOnPrimary">@color/white</item>
+    </style>
+
+    <style name="Theme.ChurchManagementApp" parent="Base.Theme.ChurchManagementApp" />
+</resources>

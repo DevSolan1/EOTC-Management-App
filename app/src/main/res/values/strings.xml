@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">EOTC Management App</string>
+    <string name="app_subtitle">Ethiopian Orthodox Tewahedo Church\nCentral Management System</string>
+    <string name="managed_by">Managed by the Holy Synod</string>
+    <string name="login">Login</string>
+    <string name="username">Username</string>
+    <string name="password">Password</string>
+    <string name="logout">Logout</string>
+    <string name="dashboard">Dashboard</string>
+    <string name="church_structure">Church Structure</string>
+    <string name="members">Members</string>
+    <string name="announcements">Announcements</string>
+    <string name="reports">Reports</string>
+    <string name="zonal_dioceses">Zonal Dioceses</string>
+    <string name="woreda_dioceses">Woreda Dioceses</string>
+    <string name="parishes">Parishes</string>
+    <string name="add">Add</string>
+    <string name="save">Save</string>
+    <string name="search">Search</string>
+    <string name="transfer">Transfer</string>
+    <string name="nav_open">Open navigation</string>
+    <string name="nav_close">Close navigation</string>
+    <string name="events">Events</string>
+    <string name="attendance">Attendance</string>
+    <string name="save_attendance">Save Attendance</string>
+    <string name="tap_for_details">Tap for details</string>
+    <string name="tap_cards_hint">Tap any card or list item to open full details</string>
+    <string name="login_welcome">Welcome Back</string>
+    <string name="login_subtitle">Sign in to access the EOTC Central Management System</string>
+    <string name="sign_in">Sign In</string>
+    <string name="org_name">Ethiopian Orthodox Tewahedo Church</string>
+    <string name="system_name">Central Management System</string>
+    <string name="transfers">Transfers</string>
+    <string name="accounts">Accounts</string>
+</resources>
